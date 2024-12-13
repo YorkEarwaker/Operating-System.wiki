@@ -7,14 +7,22 @@ Content started due to requirement for dual boot system for NEST neuron simulati
 Objective
 * Dual boot Ubuntu linux on original Win install base .
 
+Activities - Ubuntu linux dual boot
+* Defrag disk, windows files, 
+* Disk Management to free up space, for Ubuntu linux
+* Don't do SWSP partition on SSD due to unecessary wear?
+* Set boot only EFI?
+* CSM compatability turned off?
+* ...
+
 TODO
 * <todo: consider, dual boot Ubuntu linux, root partition ~30G more?, home partition ~1G more?, swap partition ~8G more?, >
 * <todo: determine; Brave VPN, dual boot Ubuntu linux, licensing, Ubuntu compatible? >
-* <todo: determine; GPT is compatible with disk partition for Ubuntu linux, on Win partition style guid partition table GPT intel ssd disk0, >
 * <todo: determine; UEFI mode in the BIOS is enabled. As this is needed by GPT. >
 
 DONE
 * <done: some initial research, iterate until clear this is possible on current hardware, >
+* <done: GPT is compatible with disk partition for Ubuntu linux, on Win partition style guid partition table GPT intel ssd disk0, >
 
 ## Libraries
 
@@ -27,7 +35,7 @@ Ubuntu, linux, dual boot
 * Ubuntu desktop, help [WS](https://help.ubuntu.com/), Official Ubuntu Documentation, developed and maintained by the Ubuntu Documentation Project
 * Ubuntu docs, Canonical, [WS](https://docs.ubuntu.com/), Ubuntu documentation. The docs directory for all Ubuntu operating systems and products.
 * Ubuntu wiki, [WS](https://wiki.ubuntu.com), 
-* 
+* Ubuntu, UFEI, [WS](https://help.ubuntu.com/community/UEFI), installing Ubuntu on UEFI 
 
 ## References
 
@@ -40,9 +48,10 @@ Terms - dual boot, multi boot
 
 Terms - partitioning
 * Disk partitioning, [WP](https://en.wikipedia.org/wiki/Disk_partitioning)
-* GUID partition table GPT, [WP](https://en.wikipedia.org/wiki/GUID_Partition_Table)
+* GUID partition table GPT, [WP](https://en.wikipedia.org/wiki/GUID_Partition_Table), supported by most linux distributions, 
 * Partition alignment, [WP](https://en.wikipedia.org/wiki/Partition_alignment)
 * Partition table types, [WP](https://en.wikipedia.org/wiki/Logical_Disk_Manager#Partition_table_types)
+* Unified Extensible Firmware Interface UEFI, , EFI
 
 News Papers
 
