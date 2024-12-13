@@ -33,6 +33,8 @@ Ubuntu, linux, dual boot
 
 Terms
 * Multi booting, [WP](https://en.wikipedia.org/wiki/Multi-booting), dual boot
+* Boot loader
+* Partition table types, [WP](https://en.wikipedia.org/wiki/Logical_Disk_Manager#Partition_table_types)
 
 News Papers
 
