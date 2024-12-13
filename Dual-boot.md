@@ -36,9 +36,11 @@ Terms - dual boot, multi boot
 * Boot loader
 * Comparison of boot loaders
 * Mulitiboot specification
+* Windows Boot Manager
 
-Terms - Partitioning
+Terms - partitioning
 * Disk partitioning, [WP](https://en.wikipedia.org/wiki/Disk_partitioning)
+* GUID partition table GPT, [WP](https://en.wikipedia.org/wiki/GUID_Partition_Table)
 * Partition alignment, [WP](https://en.wikipedia.org/wiki/Partition_alignment)
 * Partition table types, [WP](https://en.wikipedia.org/wiki/Logical_Disk_Manager#Partition_table_types)
 
