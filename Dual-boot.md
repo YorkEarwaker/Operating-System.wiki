@@ -69,6 +69,7 @@ Dual boot, benchmarking, WSL & Ubuntu linux dual boot
 
 Dual boot, installing, 
 * How do I install Ubuntu alongside a pre-installed Windows with UEFI?[WS](https://askubuntu.com/questions/221835/how-do-i-install-ubuntu-alongside-a-pre-installed-windows-with-uefi), askubuntu, Stackexchange, 
+* MOK Message When Booting Linux with Secure Boot Enabled, [WS](https://www.dell.com/support/kbdoc/en-us/000221584/mok-message-when-booting-linux-with-secure-boot-enabled), Dell, 
 * 
 
 Dual boot, partitioning, 
