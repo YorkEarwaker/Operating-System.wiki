@@ -1,5 +1,7 @@
 Dual boot systems, Linux and Win
 
+Content started due to requirement for dual boot system for NEST neuron simulation tool environment, see [GH](https://github.com/YorkEarwaker/FindingThingsOut/tree/master/nn/snn-sb/nest_intro), .
+
 ## Libraries
 
 WSL Windows Subsystem for Linux 
