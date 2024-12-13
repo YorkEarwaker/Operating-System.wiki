@@ -18,6 +18,7 @@ Activities - Ubuntu linux dual boot
 * ...
 
 TODO
+* <todo: consider, Mint and other flavours of Linux of Ubuntu, >
 * <todo: consider, dual boot Ubuntu linux, root partition ~30G more?, home partition ~1G more?, swap partition ~8G more?, >
 * <todo: determine; Brave VPN, dual boot Ubuntu linux, licensing, Ubuntu compatible? >
 * <todo: determine; UEFI mode in the BIOS is enabled. As this is needed by GPT. >
