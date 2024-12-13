@@ -10,8 +10,10 @@ Objective
 Activities - Ubuntu linux dual boot
 * Defrag disk, windows files, 
 * Disk Management to free up space, for Ubuntu linux
+
+<todo: consider, move activities with question mark items to todo list until resolved, >
 * Don't do SWSP partition on SSD due to unecessary wear?
-* Set boot only EFI?
+* Set boot only EFI? 
 * CSM compatability turned off?
 * Disable Windows BitLocker before installing Ubuntu?
 * EXT4 Journalling System? for Ubuntu linux partition file system. Linux cannot be installed on Win NTFS file system.
@@ -20,6 +22,7 @@ Activities - Ubuntu linux dual boot
 TODO
 * <todo: consider, Mint and other flavours of Linux of Ubuntu, >
 * <todo: consider, dual boot Ubuntu linux, root partition ~30G more?, home partition ~1G more?, swap partition ~8G more?, >
+* <todo: consider, root partition ~400/500G, >
 * <todo: determine; Brave VPN, dual boot Ubuntu linux, licensing, Ubuntu compatible? >
 * <todo: determine; UEFI mode in the BIOS is enabled. As this is needed by GPT. >
 
