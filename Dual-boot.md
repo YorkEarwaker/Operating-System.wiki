@@ -35,7 +35,7 @@ Ubuntu, linux, dual boot
 * Ubuntu desktop, help [WS](https://help.ubuntu.com/), Official Ubuntu Documentation, developed and maintained by the Ubuntu Documentation Project
 * Ubuntu docs, Canonical, [WS](https://docs.ubuntu.com/), Ubuntu documentation. The docs directory for all Ubuntu operating systems and products.
 * Ubuntu wiki, [WS](https://wiki.ubuntu.com), 
-* Ubuntu, UFEI, [WS](https://help.ubuntu.com/community/UEFI), installing Ubuntu on UEFI 
+* Ubuntu, UFEI, [WS](https://help.ubuntu.com/community/UEFI), installing Ubuntu on UEFI, 
 
 ## References
 
@@ -51,7 +51,7 @@ Terms - partitioning
 * GUID partition table GPT, [WP](https://en.wikipedia.org/wiki/GUID_Partition_Table), supported by most linux distributions, 
 * Partition alignment, [WP](https://en.wikipedia.org/wiki/Partition_alignment)
 * Partition table types, [WP](https://en.wikipedia.org/wiki/Logical_Disk_Manager#Partition_table_types)
-* Unified Extensible Firmware Interface UEFI, , EFI
+* Unified Extensible Firmware Interface UEFI, , EFI, modern replacement for BIOS, 
 
 News Papers
 
@@ -65,7 +65,11 @@ Dual boot, benchmarking, WSL & Ubuntu linux dual boot
 * Windows 10 WSL vs. Linux Performance For Early 2018, [WS](https://www.phoronix.com/review/wsl-february-2018), 22 February 2018, Michael Larabel, Operating Systems, phoronix
 * Dual booting Windows and Ubuntu: is it even worth it with WSL?, [WS](https://dev.to/proman4713/dual-booting-windows-and-ubuntu-is-it-even-worth-it-with-wsl-576o), 30 Aug 2044, short answer yes! #linux, #ubuntu, #bash, #archlinux, 
 
-Dual boot, partitioning, installing, 
+Dual boot, installing, 
+* How do I install Ubuntu alongside a pre-installed Windows with UEFI?[WS](https://askubuntu.com/questions/221835/how-do-i-install-ubuntu-alongside-a-pre-installed-windows-with-uefi), askubuntu, Stackexchange, 
+* 
+
+Dual boot, partitioning, 
 * What Is the Recommended Size for Boot Partition, [WS](https://www.baeldung.com/cs/boot-partition-ideal-size), 6 July 2024, Baeldung,
 * Can I have both Windows dynamic disk partition and some other non-Windows partition on the same disk?, [WS](), 31 August 2012, Stackexchange, Superuser 
 * <todo: Windows 10 Dynamic Partitioning, check for issues re partitioning for Ubuntu standalone, >
