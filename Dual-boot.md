@@ -13,6 +13,8 @@ Activities - Ubuntu linux dual boot
 * Don't do SWSP partition on SSD due to unecessary wear?
 * Set boot only EFI?
 * CSM compatability turned off?
+* Disable Windows BitLocker before installing Ubuntu?
+* EXT4 Journalling System? for Ubuntu linux partition file system. Linux cannot be installed on Win NTFS file system.
 * ...
 
 TODO
