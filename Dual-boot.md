@@ -2,12 +2,19 @@ Dual boot systems, Linux and Win
 
 Content started due to requirement for dual boot system for NEST neuron simulation tool environment, see [GH](https://github.com/YorkEarwaker/FindingThingsOut/tree/master/nn/snn-sb/nest_intro), .
 
+### Status
+
 Objective
 * Dual boot Ubuntu linux on original Win install base .
 
 TODO
+* <todo: consider, dual boot Ubuntu linux, root partition ~30G more?, home partition ~1G more?, swap partition ~8G more?, >
+* <todo: determine; Brave VPN, dual boot Ubuntu linux, licensing, Ubuntu compatible? >
 * <todo: determine; GPT is compatible with disk partition for Ubuntu linux, on Win partition style guid partition table GPT intel ssd disk0, >
 * <todo: determine; UEFI mode in the BIOS is enabled. As this is needed by GPT. >
+
+DONE
+* <done: some initial research, iterate until clear this is possible on current hardware, >
 
 ## Libraries
 
