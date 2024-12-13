@@ -31,11 +31,13 @@ Ubuntu, linux, dual boot
 
 ## References
 
-Terms
+Terms - dual boot, multi boot
 * Multi booting, [WP](https://en.wikipedia.org/wiki/Multi-booting), dual boot
 * Boot loader
+* Comparison of boot loaders
+* Mulitiboot specification
 
-Partitioning
+Terms - Partitioning
 * Disk partitioning, [WP](https://en.wikipedia.org/wiki/Disk_partitioning)
 * Partition alignment, [WP](https://en.wikipedia.org/wiki/Partition_alignment)
 * Partition table types, [WP](https://en.wikipedia.org/wiki/Logical_Disk_Manager#Partition_table_types)
