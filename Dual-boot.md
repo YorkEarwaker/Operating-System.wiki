@@ -50,6 +50,7 @@ Dual boot, partitioning, installing,
 * What Is the Recommended Size for Boot Partition, [WS](https://www.baeldung.com/cs/boot-partition-ideal-size), 6 July 2024, Baeldung,
 * Can I have both Windows dynamic disk partition and some other non-Windows partition on the same disk?, [WS](), 31 August 2012, Stackexchange, Superuser 
 * <todo: Windows 10 Dynamic Partitioning, check for issues re partitioning for Ubuntu standalone, >
+* Can I install Ubuntu in dual boot mode on a disk that has GPT partition style?, [WS](https://askubuntu.com/questions/1315889/can-i-install-ubuntu-in-dual-boot-mode-on-a-disk-that-has-gpt-partition-style), 12 February 2021, aksubuntu, Stackexchange, 
 
 Dual boot, - networking, security, vpn, firewall
 * Connect to a VPN, [WS](https://help.ubuntu.com/stable/ubuntu-help/net-vpn-connect.html.en), Networking, Ubuntu,
