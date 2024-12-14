@@ -38,10 +38,11 @@ WSL Windows Subsystem for Linux
 * Ubuntu WSL/WSL2 subreddit, [WS](https://www.reddit.com/r/bashonubuntuonwindows/)
 * WSL Basic Commands, docs [WS](https://learn.microsoft.com/en-us/windows/wsl/basic-commands), Microsoft,
 
-Ubuntu, information resources
+Ubuntu, resources
 * Ubuntu desktop, help [WS](https://help.ubuntu.com/), Official Ubuntu Documentation, developed and maintained by the Ubuntu Documentation Project
 * Ubuntu docs, Canonical, [WS](https://docs.ubuntu.com/), Ubuntu documentation. The docs directory for all Ubuntu operating systems and products.
 * Ubuntu wiki, [WS](https://wiki.ubuntu.com), 
+* Ubuntu download, [WS](https://ubuntu.com/download), 
 
 Ubuntu, tutorials
 * Ubuntu, tutorial, Try Ubuntu before you install it, [WS](https://ubuntu.com/tutorials/try-ubuntu-before-you-install#1-getting-started) liveUSB
