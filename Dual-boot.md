@@ -46,6 +46,7 @@ Ubuntu, resources
 
 Ubuntu, tutorials
 * Ubuntu, tutorial, Try Ubuntu before you install it, [WS](https://ubuntu.com/tutorials/try-ubuntu-before-you-install#1-getting-started) liveUSB
+* Ubuntu, tutorial, Create a bootable USB stick with Rufus on Windows, [WS](https://ubuntu.com/tutorials/create-a-usb-stick-on-windows#1-overview) liveUSB
 
 Ubutnu, help
 * Ubuntu, help, UFEI, [WS](https://help.ubuntu.com/community/UEFI), installing Ubuntu on UEFI, 
