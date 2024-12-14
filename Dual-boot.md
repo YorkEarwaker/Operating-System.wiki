@@ -47,9 +47,14 @@ Ubuntu, resources
 Ubuntu, tutorials
 * Ubuntu, tutorial, Try Ubuntu before you install it, [WS](https://ubuntu.com/tutorials/try-ubuntu-before-you-install#1-getting-started) liveUSB
 * Ubuntu, tutorial, Create a bootable USB stick with Rufus on Windows, [WS](https://ubuntu.com/tutorials/create-a-usb-stick-on-windows#1-overview) liveUSB
+* Ubuntu, tutorial, Install Ubuntu desktop, [WS](https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview), Etcher liveUSB for desktop install, 
 
 Ubutnu, help
 * Ubuntu, help, UFEI, [WS](https://help.ubuntu.com/community/UEFI), installing Ubuntu on UEFI, 
+
+Tools - liveUSB, bootable USB
+* Etcher, balinda, recomended by Ubuntu
+* Rufus, 
 
 ## References
 
