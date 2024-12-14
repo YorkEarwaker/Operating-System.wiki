@@ -58,8 +58,8 @@ Ubutnu, help
 * Ubuntu, help, UFEI, [WS](https://help.ubuntu.com/community/UEFI), installing Ubuntu on UEFI, 
 
 Tools - liveUSB, bootable USB
-* Etcher, balinda, recomended by Ubuntu
-* Rufus, 
+* Etcher, [WS](https://etcher.balena.io/), balena, recomended by Ubuntu, simpler to use
+* Rufus, [WS](https://rufus.ie/en/)
 
 ## References
 
