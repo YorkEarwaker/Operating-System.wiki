@@ -23,7 +23,9 @@ TODO
 * <todo: research, Ubuntu liveUSB, USB boot?>
 * <todo: consider, Mint and other flavours of Ubuntu Linux, >
 * <todo: consider, dual boot Ubuntu linux, root partition ~30G more?, home partition ~1G more?, swap partition ~8G more?, >
-* <todo: consider, root partition ~400/500G, >
+* <todo: consider, Linux other than Ubuntu, >
+* <todo: consider, root partition ~400/500G, one Ubuntu Linux partition >
+* <todo: consider, root partition ~200/250G, two separate Linux partitions; first Ubuntu, second TBD >
 * <todo: determine; Brave VPN, dual boot Ubuntu linux, licensing, Ubuntu compatible? >
 * <todo: determine; UEFI mode in the BIOS is enabled. As this is needed by GPT. >
 
