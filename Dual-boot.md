@@ -43,6 +43,11 @@ Ubuntu, resources
 * Ubuntu docs, Canonical, [WS](https://docs.ubuntu.com/), Ubuntu documentation. The docs directory for all Ubuntu operating systems and products.
 * Ubuntu wiki, [WS](https://wiki.ubuntu.com), 
 * Ubuntu download, [WS](https://ubuntu.com/download), 
+* Ubuntu, askubuntu, [WS](https://askubuntu.com/), Stackexchange, 
+* Ubunut, discord, [WS](https://discourse.ubuntu.com/)
+* Ubuntu, forums, [WS](https://ubuntuforums.org/), legacy, replaced by discord, 
+* Ubuntu, Chatlist, [WS](https://wiki.ubuntu.com/IRC/ChannelList), Chat, IRC moving to Matrix, Matrix preferred, 
+* Ubuntu, Matrix, [WS](https://ubuntu.com/community/communications/matrix/onboarding), getting started with Matrix
 
 Ubuntu, tutorials
 * Ubuntu, tutorial, Try Ubuntu before you install it, [WS](https://ubuntu.com/tutorials/try-ubuntu-before-you-install#1-getting-started) liveUSB
