@@ -8,6 +8,8 @@ Objective
 * Dual boot Ubuntu linux on original Win install base .
 
 Activities - Ubuntu linux dual boot
+* Uninstall unecessary software, win.
+* Delete all unecessary content, win.
 * Defrag disk, windows files, 
 * Disk Management to free up space, for Ubuntu linux
 
