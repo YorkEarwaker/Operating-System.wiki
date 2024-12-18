@@ -1,5 +1,11 @@
 
 
+## Software
+
+Browser
+* Brave [WS](https://brave.com/linux/), linux install
+* Brave portable [WS](https://github.com/brave/browser-laptop/issues/2953), liveUSB flash drive, not yet available, 
+
 ## References
 
 Linux distributions
