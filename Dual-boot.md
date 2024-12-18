@@ -67,6 +67,19 @@ Tools - liveUSB, bootable USB
 * List of tools to create bootable USB, [WP](https://en.wikipedia.org/wiki/List_of_tools_to_create_bootable_USB), 
 * List of Linux distributions that run from RAM, [WP](https://en.wikipedia.org/wiki/List_of_Linux_distributions_that_run_from_RAM), 
 
+## Software
+
+Browser
+* Brave [WS](https://brave.com/linux/), linux install
+* Brave portable [WS](https://github.com/brave/browser-laptop/issues/2953), liveUSB flash drive, not yet available from Brave, 
+* Brave protabel apps org [GH](https://github.com/portapps/brave-portable/), not official Brave, <todo: investigate further, likely security issues? >
+* Tor browser [WS](https://www.torproject.org/download/), 
+* Tor browser portable [WS](https://tb-manual.torproject.org/make-tor-portable/), liveUSB flash drive, <todo: assume same for Brave? >
+* 
+
+Orgs
+* PortableApps.org, <todo: requires due dilligence, related to liveUSB flash drive issue. >
+
 ## References
 
 Terms - dual boot, multi boot
