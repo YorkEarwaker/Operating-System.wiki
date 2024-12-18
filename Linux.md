@@ -7,6 +7,9 @@ Browser
 * Brave portable [WS](https://github.com/brave/browser-laptop/issues/2953), liveUSB flash drive, not yet available, 
 * Tor browser [WS](https://www.torproject.org/download/), liveUSB flash drive, available?
 
+Orgs
+* PortableApps.org, <todo: consider a seperate page for this item? related to liveUSB flash drive issue. >
+
 ## References
 
 Linux distributions
