@@ -97,6 +97,9 @@ Terms - partitioning
 * Partition table types, [WP](https://en.wikipedia.org/wiki/Logical_Disk_Manager#Partition_table_types)
 * Unified Extensible Firmware Interface UEFI, , EFI, modern replacement for BIOS, 
 
+Terms - distribution
+* Runtime identifier RID, .Net [WS](https://learn.microsoft.com/en-us/dotnet/core/rid-catalog)
+
 News Papers
 
 WSL Windows Subsystem for Linux 
