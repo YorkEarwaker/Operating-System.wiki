@@ -112,7 +112,7 @@ Dual boot, benchmarking, WSL & Ubuntu linux dual boot
 Dual boot, installing, 
 * How do I install Ubuntu alongside a pre-installed Windows with UEFI?[WS](https://askubuntu.com/questions/221835/how-do-i-install-ubuntu-alongside-a-pre-installed-windows-with-uefi), askubuntu, Stackexchange, 
 * MOK Message When Booting Linux with Secure Boot Enabled, [WS](https://www.dell.com/support/kbdoc/en-us/000221584/mok-message-when-booting-linux-with-secure-boot-enabled), Dell, 
-* 
+* Full install/persistant live-boot on USB for private browsing?[WS](https://forums.linuxmint.com/viewtopic.php?t=320717&sid=695540fe0e896dfd4538ff0a81c24476), 
 
 Dual boot, partitioning, 
 * What Is the Recommended Size for Boot Partition, [WS](https://www.baeldung.com/cs/boot-partition-ideal-size), 6 July 2024, Baeldung,
