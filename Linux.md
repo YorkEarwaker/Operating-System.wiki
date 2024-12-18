@@ -4,8 +4,10 @@
 
 Linux distributions
 * Debian
-* Fedora
+* Mint
 * Ubuntu
+* Fedora
+* OpenSUSE
 * List of Linux distributions
 * List of Linux distributions that run from RAM, [WP](https://en.wikipedia.org/wiki/List_of_Linux_distributions_that_run_from_RAM), 
 
