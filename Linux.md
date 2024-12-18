@@ -5,6 +5,7 @@
 Browser
 * Brave [WS](https://brave.com/linux/), linux install
 * Brave portable [WS](https://github.com/brave/browser-laptop/issues/2953), liveUSB flash drive, not yet available, 
+* Tor browser [WS](https://www.torproject.org/download/), liveUSB flash drive, available?
 
 ## References
 
