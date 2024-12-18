@@ -2,7 +2,7 @@ Dual boot systems, Linux and Win
 
 Content started due to requirement for dual boot system for NEST neuron simulation tool environment, see [GH](https://github.com/YorkEarwaker/FindingThingsOut/tree/master/nn/snn-sb/nest_intro), .
 
-### Status
+## Status
 
 Objective
 * Dual boot Ubuntu linux on original Win install base .
@@ -62,8 +62,10 @@ Ubutnu, help
 * Ubuntu, help, UFEI, [WS](https://help.ubuntu.com/community/UEFI), installing Ubuntu on UEFI, 
 
 Tools - liveUSB, bootable USB
-* Etcher, [WS](https://etcher.balena.io/), balena, recomended by Ubuntu, simpler to use
-* Rufus, [WS](https://rufus.ie/en/)
+* Etcher, [WS](https://etcher.balena.io/), balena, recomended by Ubuntu tutorial, simpler to use
+* Rufus, [WP](https://en.wikipedia.org/wiki/Rufus_(software)), [WS](https://rufus.ie/en/), Reliable USB Formatting Utiliy with Source, Ubuntu tutorial reference, 
+* List of tools to create bootable USB, [WP](https://en.wikipedia.org/wiki/List_of_tools_to_create_bootable_USB), 
+* List of Linux distributions that run from RAM, [WP](https://en.wikipedia.org/wiki/List_of_Linux_distributions_that_run_from_RAM), 
 
 ## References
 
@@ -71,6 +73,7 @@ Terms - dual boot, multi boot
 * Multi booting, [WP](https://en.wikipedia.org/wiki/Multi-booting), dual boot
 * Boot loader
 * Comparison of boot loaders
+* Live USB, bootable flash drive, 
 * Mulitiboot specification
 * Windows Boot Manager
 
