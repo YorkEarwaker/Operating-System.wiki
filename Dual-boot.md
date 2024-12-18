@@ -62,8 +62,8 @@ Ubutnu, help
 * Ubuntu, help, UFEI, [WS](https://help.ubuntu.com/community/UEFI), installing Ubuntu on UEFI, 
 
 Tools - liveUSB, bootable USB
-* Etcher, [WP](https://en.wikipedia.org/wiki/Etcher_(software)), [WS](https://etcher.balena.io/), balena, recomended by Ubuntu tutorial, simpler to use
-* Rufus, [WP](https://en.wikipedia.org/wiki/Rufus_(software)), [WS](https://rufus.ie/en/), Reliable USB Formatting Utiliy with Source, Ubuntu tutorial reference, 
+* Etcher, [GH](https://github.com/balena-io/etcher/), [WP](https://en.wikipedia.org/wiki/Etcher_(software)), [WS](https://etcher.balena.io/), balena, recomended by Ubuntu tutorial, simpler to use
+* Rufus, [GH](https://github.com/pbatard/rufus), [WP](https://en.wikipedia.org/wiki/Rufus_(software)), [WS](https://rufus.ie/en/), Reliable USB Formatting Utiliy with Source, Ubuntu tutorial reference, 
 * List of tools to create bootable USB, [WP](https://en.wikipedia.org/wiki/List_of_tools_to_create_bootable_USB), 
 * List of Linux distributions that run from RAM, [WP](https://en.wikipedia.org/wiki/List_of_Linux_distributions_that_run_from_RAM), 
 
