@@ -47,6 +47,7 @@ Ubuntu, resources
 * Ubuntu docs, Canonical, [WS](https://docs.ubuntu.com/), Ubuntu documentation. The docs directory for all Ubuntu operating systems and products.
 * Ubuntu wiki, [WS](https://wiki.ubuntu.com), 
 * Ubuntu download, [WS](https://ubuntu.com/download), 
+* Ubuntu download, desktop, [WS](https://ubuntu.com/download/desktop), blog [WS](https://ubuntu.com/blog/desktop), guide help [WS](https://help.ubuntu.com/stable/ubuntu-help/), 
 * Ubuntu, askubuntu, [WS](https://askubuntu.com/), Stackexchange, 
 * Ubunut, discord, [WS](https://discourse.ubuntu.com/)
 * Ubuntu, forums, [WS](https://ubuntuforums.org/), legacy, replaced by discord, 
@@ -62,7 +63,7 @@ Ubutnu, help
 * Ubuntu, help, UFEI, [WS](https://help.ubuntu.com/community/UEFI), installing Ubuntu on UEFI, 
 
 Tools - liveUSB, bootable USB
-* Etcher, [GH](https://github.com/balena-io/etcher/), [WP](https://en.wikipedia.org/wiki/Etcher_(software)), [WS](https://etcher.balena.io/), balena, recomended by Ubuntu tutorial, simpler to use
+* Etcher, [GH](https://github.com/balena-io/etcher/), [WP](https://en.wikipedia.org/wiki/Etcher_(software)), [WS](https://etcher.balena.io/), Recovering broken drives, docs [GH](https://github.com/balena-io/etcher/blob/master/docs/USER-DOCUMENTATION.md?d_id=92e06341-01fc-4a38-a96b-16e28fc39aa8&s_id=1672837261619#recovering-broken-drives) balena, recomended by Ubuntu tutorial, simpler to use
 * Rufus, [GH](https://github.com/pbatard/rufus), [WP](https://en.wikipedia.org/wiki/Rufus_(software)), [WS](https://rufus.ie/en/), Reliable USB Formatting Utiliy with Source, Ubuntu tutorial reference, 
 * List of tools to create bootable USB, [WP](https://en.wikipedia.org/wiki/List_of_tools_to_create_bootable_USB), 
 * List of Linux distributions that run from RAM, [WP](https://en.wikipedia.org/wiki/List_of_Linux_distributions_that_run_from_RAM), 
@@ -131,4 +132,13 @@ Dual boot, - networking, security, vpn, firewall
 * Uncomplicated Firewall ufw, [WS](https://wiki.ubuntu.com/UncomplicatedFirewall), wiki, Ubuntu
 * UFW & VPN : How to allow reconnection, [WS](https://askubuntu.com/questions/627622/ufw-vpn-how-to-allow-reconnection), 24 May 2015, askubuntu, Stackexchange,
 * 
+
+News Papers - Releases, Ubuntu upgrade path, Long Term Suppot LTS, 
+* Future LTS upgrade from 22.10 [WS](https://askubuntu.com/questions/1448224/future-lts-upgrade-from-22-10), Ask Ubuntu, StackExchange, 
+* BurningIsoHowto, docs [WS](https://help.ubuntu.com/community/BurningIsoHowto), 
+* How to upgrade your Ubuntu release, [WS](https://documentation.ubuntu.com/server/how-to/software/upgrade-your-release/index.html), Ubuntu Server, In this page we show how to upgrade an Ubuntu Server or Ubuntu cloud image to the next release
+* Releases [WS](https://wiki.ubuntu.com/Releases), wiki, Ubuntu, 
+* The Ubuntu lifecycle and release cadence, [WS](https://ubuntu.com/about/release-cycle), Ubuntu, 
+* Ubuntu releases, [WS](https://www.releases.ubuntu.com/), com, Ubuntu, These releases of Ubuntu are available
+
 
