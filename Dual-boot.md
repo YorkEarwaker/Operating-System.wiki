@@ -98,7 +98,11 @@ Terms - partitioning
 * Partition table types, [WP](https://en.wikipedia.org/wiki/Logical_Disk_Manager#Partition_table_types)
 * Unified Extensible Firmware Interface UEFI, , EFI, modern replacement for BIOS, 
 
-Terms - distribution
+Terms - base, distribution, flavour/spin
+* Linux distribution, distro, a distinct linux code repository, one distribution is incompatible with another,
+* RHEL fedora, distribution
+* Canonical ubuntu, distribution
+* Desktop Environment DE, user interface, 
 * Runtime identifier RID, .Net [WS](https://learn.microsoft.com/en-us/dotnet/core/rid-catalog)
 
 News Papers
@@ -140,5 +144,18 @@ News Papers - Releases, Ubuntu upgrade path, Long Term Suppot LTS,
 * Releases [WS](https://wiki.ubuntu.com/Releases), wiki, Ubuntu, 
 * The Ubuntu lifecycle and release cadence, [WS](https://ubuntu.com/about/release-cycle), Ubuntu, 
 * Ubuntu releases, [WS](https://www.releases.ubuntu.com/), com, Ubuntu, These releases of Ubuntu are available
+
+News Papers - Linux distributions, Ubuntu desktop flavours, derivatives, ecosystem
+* Ubuntu Flavors, [WS](https://wiki.ubuntu.com/UbuntuFlavors), wiki, ubuntu
+* Ubuntu Derivatives [WS](https://wiki.ubuntu.com/DerivativeTeam/Derivatives), wiki, ubuntu
+* Understanding the Differences Between Official Ubuntu Flavors, [WS](https://www.reddit.com/r/linux4noobs/comments/ks3ne1/understanding_the_differences_between_official/), linux4noobs, 
+* Which Ubuntu distro/flavor would you recommend for modern web dev work + some daily stuff and why?, [WS](https://www.reddit.com/r/webdev/comments/1bu3g6o/which_ubuntu_distroflavor_would_you_recommend_for/), webdev, 
+* Why Ubuntu isn't widely adopted?, [WS](https://www.reddit.com/r/linux/comments/1hdp43d/why_ubuntu_isnt_widely_adopted/), linux, 
+* What is the difference between a Linux "distribution" and a Linux "flavor", [WS](https://www.reddit.com/r/linux4noobs/comments/kg6int/what_is_the_difference_between_a_linux/), linux4boobs, 
+* 12 Best Linux Distros For Programming In 2024, [WS](https://fossbytes.com/best-linux-distros-for-programming-developers/), 25 September 2024, Adarsh Verma, Geek List, FOSSBYTES, 
+
+
+
+
 
 
